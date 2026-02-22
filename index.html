@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Mind Mesh</title>
+  <link rel="stylesheet" href="index.css">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+</head>
+<body>
+
+  <div style="display:flex;align-items:center;gap:10px;">
+    <img class="headerlogo" src="Ots-Analyz.jpg" alt="Ots-Analyzer">
+    <div class="title-Container">
+    <h1 class="image-name">Ots-Analyzer</h1>
+    <p class="publishing"><i>Powered By OTS</i></p>
+    </div>
+  </div>
+
+  <div class="ChatbotName">
+    <h1>Mind Mesh</h1>
+  </div>
+
+  <div id="Greetings">
+    <h1 class="title">Hello there!👋</h1>
+  </div>
+
+  <div class="upload-container">
+    <div class="upload-box image">
+      <i class="bi bi-card-image"></i>
+      <p>Please provide image</p>
+    </div>
+    <div class="upload-box pdf">
+      <i class="bi bi-filetype-pdf"></i>
+      <p>Please Provide pdf</p>
+    </div>
+    <div class="upload-box data">
+      <i class="bi bi-file-spreadsheet-fill"></i>
+      <p>Update Data from table</p>
+    </div>
+  </div>
+
+  <!-- CHAT AREA -->
+  <div id="chatContainer"></div>
+
+  <!-- INPUT BAR -->
+  <div class="chat-input">
+    <div class="plus-container">
+      <i class="bi bi-file-plus"></i>
+    </div>
+
+    <div id="fileBadge" class="file-preview"></div>
+
+    <input type="text" id="queryInput" placeholder="Type something here" />
+
+    <button class="send-btn" id="sendButton">
+      <i class="bi bi-send-arrow-down-fill"></i>
+    </button>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
